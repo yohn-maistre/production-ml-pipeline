@@ -1,5 +1,11 @@
 # Technical Report: End-to-End Customer Churn Prediction Pipeline
 
+   ## 🚀 Quick Start
+```bash
+   pip install -r requirements-dev.txt
+   jupyter notebook 1_data_preprocessing.ipynb
+```
+
 ## 1. Project Overview & Final Outcome
 
 This project documents the journey of building a production-ready pipeline to predict customer churn. The initial goal was to simply build a model, but the project quickly evolved into a much more interesting and realistic challenge: **how do you build a robust monitoring system for a model when the tools are rapidly evolving?**
