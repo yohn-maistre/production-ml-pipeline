@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/jind0sh/Code/jupyter-notebooks/churn_assessment/mlruns/117131108925797904/fe0984ca927d492bbb0e17bfbb30014a/artifacts
+end_time: 1762079602298
+entry_point_name: ''
+experiment_id: '117131108925797904'
+lifecycle_stage: active
+run_id: fe0984ca927d492bbb0e17bfbb30014a
+run_name: catboost_hpo_final
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762079591718
+status: 3
+tags: []
+user_id: jind0sh

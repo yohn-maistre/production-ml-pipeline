@@ -1,0 +1,41 @@
+# Core data and ML
+pandas
+numpy
+sklearn
+
+# Gradient Boosting Models
+catboost
+xgboost
+lightgbm
+
+# Hyperparameter Optimization
+optuna
+
+# Explainability
+shap
+
+# Experiment Tracking
+mlflow
+
+# Deployment & Serving
+fastapi
+uvicorn
+
+# ONNX for high-performance inference
+onnx
+onnxruntime
+skl2onnx
+
+# Monitoring
+evidently[llm]
+
+# Jupyter environment for running notebooks
+jupyter
+matplotlib
+
+# Evidently visualization support
+evidently
+
+# Fast installer
+uv
+python-dotenv

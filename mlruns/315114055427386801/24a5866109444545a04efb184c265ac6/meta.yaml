@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/jind0sh/Code/jupyter-notebooks/churn_assessment/mlruns/315114055427386801/24a5866109444545a04efb184c265ac6/artifacts
+end_time: 1762018696123
+entry_point_name: ''
+experiment_id: '315114055427386801'
+lifecycle_stage: active
+run_id: 24a5866109444545a04efb184c265ac6
+run_name: xgb_optuna_final
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762018695908
+status: 4
+tags: []
+user_id: jind0sh

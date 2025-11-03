@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/jind0sh/Code/jupyter-notebooks/churn_assessment/mlruns/117131108925797904/models/m-b67ea94d5525414bb55a91fe94c2fc70/artifacts
+flavors:
+  catboost:
+    catboost_version: 1.2.8
+    code: null
+    data: model.cb
+    model_type: CatBoostClassifier
+    save_format: cbm
+  python_function:
+    data: model.cb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.catboost
+    python_version: 3.13.1
+mlflow_version: 3.5.1
+model_id: m-b67ea94d5525414bb55a91fe94c2fc70
+model_size_bytes: 3888656
+model_uuid: m-b67ea94d5525414bb55a91fe94c2fc70
+prompts: null
+run_id: fe0984ca927d492bbb0e17bfbb30014a
+utc_time_created: '2025-11-02 10:33:12.011313'

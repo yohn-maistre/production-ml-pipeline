@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/jind0sh/Code/jupyter-notebooks/churn_assessment/mlruns/117131108925797904/models/m-570f21bc1bde449fb79552216fda57d4/artifacts
+creation_timestamp: 1762087209001
+experiment_id: '117131108925797904'
+last_updated_timestamp: 1762087223321
+model_id: m-570f21bc1bde449fb79552216fda57d4
+model_type: null
+name: model
+source_run_id: 5fc2cc739c9349a886f32fac02bab94c
+status: 2
+status_message: null

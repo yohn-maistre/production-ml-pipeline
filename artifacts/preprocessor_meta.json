@@ -1,0 +1,20 @@
+{
+  "numeric_columns": [
+    "age",
+    "monthly_spend",
+    "active_days",
+    "support_tickets",
+    "spend_per_active_day",
+    "ticket_rate",
+    "low_activity_high_tickets",
+    "engagement_score",
+    "spend_per_ticket",
+    "activity_to_age_ratio",
+    "spend_vs_sub_avg"
+  ],
+  "categorical_columns": [
+    "gender",
+    "subscription_type"
+  ],
+  "feature_count_after_transform": 19
+}

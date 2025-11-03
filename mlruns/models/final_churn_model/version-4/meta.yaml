@@ -1,0 +1,15 @@
+creation_timestamp: 1762087223587
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1762087223587
+model_id: m-570f21bc1bde449fb79552216fda57d4
+name: final_churn_model
+run_id: 5fc2cc739c9349a886f32fac02bab94c
+run_link: null
+source: models:/m-570f21bc1bde449fb79552216fda57d4
+status: READY
+status_message: null
+storage_location: file:///c:/Users/jind0sh/Code/jupyter-notebooks/churn_assessment/mlruns/117131108925797904/models/m-570f21bc1bde449fb79552216fda57d4/artifacts
+user_id: null
+version: 4

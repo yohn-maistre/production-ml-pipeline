@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sklearn
+pandas
+onnxruntime
+numpy
+evidently[llm]
+python-dotenv

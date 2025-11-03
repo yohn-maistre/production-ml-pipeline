@@ -1,0 +1,6 @@
+artifact_location: file:///c:/Users/jind0sh/Code/jupyter-notebooks/churn_assessment/mlruns/315114055427386801
+creation_time: 1762018694727
+experiment_id: '315114055427386801'
+last_update_time: 1762018694727
+lifecycle_stage: active
+name: churn_models_prod
